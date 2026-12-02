@@ -1,0 +1,18 @@
+{
+  "name": "example-code-review-marketplace",
+  "metadata": {
+    "description": "Example repository-scoped code review plugin marketplace.",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "Dan Grecoe"
+  },
+  "plugins": [
+    {
+      "name": "example-code-review",
+      "description": "A report-only code review skill for local Git working-tree and branch diffs.",
+      "version": "0.1.0",
+      "source": "."
+    }
+  ]
+}
